@@ -1,5 +1,12 @@
 # @computesdk/workbench
 
+## 33.0.71
+
+### Patch Changes
+
+- Updated dependencies [cce661f]
+  - @computesdk/e2b@1.7.91
+
 ## 33.0.70
 
 ### Patch Changes

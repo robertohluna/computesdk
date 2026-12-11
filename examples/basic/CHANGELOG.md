@@ -1,5 +1,12 @@
 # @computesdk/example-basic
 
+## 0.4.159
+
+### Patch Changes
+
+- Updated dependencies [cce661f]
+  - @computesdk/e2b@1.7.91
+
 ## 0.4.158
 
 ### Patch Changes
