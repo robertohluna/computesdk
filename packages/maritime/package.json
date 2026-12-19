@@ -41,7 +41,7 @@
   "dependencies": {
     "@computesdk/provider": "workspace:*",
     "computesdk": "workspace:*",
-    "maritime-sdk": "^0.12.0"
+    "maritime-sdk": "^0.13.0"
   },
   "devDependencies": {
     "@computesdk/test-utils": "workspace:*",
