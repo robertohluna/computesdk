@@ -30,7 +30,7 @@
   "dependencies": {
     "@computesdk/provider": "workspace:*",
     "computesdk": "workspace:*",
-    "tensorlake": "^0.5.165"
+    "tensorlake": "^0.6.6"
   },
   "devDependencies": {
     "@computesdk/test-utils": "workspace:*",

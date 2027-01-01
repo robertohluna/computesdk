@@ -30,7 +30,7 @@
   "dependencies": {
     "@computesdk/provider": "workspace:*",
     "computesdk": "workspace:*",
-    "e2b": "^2.40.0"
+    "e2b": "^2.68.0"
   },
   "keywords": [
     "computesdk",

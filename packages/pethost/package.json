@@ -35,7 +35,7 @@
   "dependencies": {
     "@computesdk/provider": "workspace:*",
     "computesdk": "workspace:*",
-    "pethost": "^0.11.1"
+    "pethost": "^0.12.5"
   },
   "devDependencies": {
     "@computesdk/test-utils": "workspace:*",
